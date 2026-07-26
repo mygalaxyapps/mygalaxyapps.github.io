@@ -1,0 +1,209 @@
+{
+  "version": "1.0.0",
+  "lastUpdated": "2026-07-26T08:00:00Z",
+  "themes": [
+    {
+      "id": "galaxy_001",
+      "title": "Galaxy Stars",
+      "category": "Space",
+      "thumbnail": "https://cdn.example.com/thumbs/galaxy_stars.webp",
+      "preview": "https://cdn.example.com/previews/galaxy_stars.webp",
+      "image": "https://cdn.example.com/images/galaxy_stars.webp",
+      "resolution": "1440x3200",
+      "author": "Galaxy Studio",
+      "premium": false,
+      "featured": true,
+      "rating": 4.9,
+      "downloads": 124532,
+      "sizeMB": 3.2,
+      "tags": [
+        "stars",
+        "space",
+        "dark",
+        "night",
+        "amoled"
+      ]
+    },
+    {
+      "id": "galaxy_002",
+      "title": "Purple Nebula",
+      "category": "Galaxy",
+      "thumbnail": "https://cdn.example.com/thumbs/purple_nebula.webp",
+      "preview": "https://cdn.example.com/previews/purple_nebula.webp",
+      "image": "https://cdn.example.com/images/purple_nebula.webp",
+      "resolution": "1440x3200",
+      "author": "Galaxy Studio",
+      "premium": false,
+      "featured": false,
+      "rating": 4.8,
+      "downloads": 98541,
+      "sizeMB": 2.8,
+      "tags": [
+        "nebula",
+        "purple",
+        "space"
+      ]
+    },
+    {
+      "id": "galaxy_003",
+      "title": "Milky Way",
+      "category": "Universe",
+      "thumbnail": "https://cdn.example.com/thumbs/milky_way.webp",
+      "preview": "https://cdn.example.com/previews/milky_way.webp",
+      "image": "https://cdn.example.com/images/milky_way.webp",
+      "resolution": "1440x3200",
+      "author": "Galaxy Studio",
+      "premium": true,
+      "featured": true,
+      "rating": 5.0,
+      "downloads": 215678,
+      "sizeMB": 4.1,
+      "tags": [
+        "milkyway",
+        "stars",
+        "universe"
+      ]
+    },
+    {
+      "id": "galaxy_004",
+      "title": "Blue Cosmos",
+      "category": "Space",
+      "thumbnail": "https://cdn.example.com/thumbs/blue_cosmos.webp",
+      "preview": "https://cdn.example.com/previews/blue_cosmos.webp",
+      "image": "https://cdn.example.com/images/blue_cosmos.webp",
+      "resolution": "1440x3200",
+      "author": "Galaxy Studio",
+      "premium": false,
+      "featured": false,
+      "rating": 4.7,
+      "downloads": 76321,
+      "sizeMB": 2.6,
+      "tags": [
+        "blue",
+        "cosmos",
+        "amoled"
+      ]
+    },
+    {
+      "id": "galaxy_005",
+      "title": "Golden Galaxy",
+      "category": "Abstract",
+      "thumbnail": "https://cdn.example.com/thumbs/golden_galaxy.webp",
+      "preview": "https://cdn.example.com/previews/golden_galaxy.webp",
+      "image": "https://cdn.example.com/images/golden_galaxy.webp",
+      "resolution": "1440x3200",
+      "author": "Galaxy Studio",
+      "premium": true,
+      "featured": false,
+      "rating": 4.9,
+      "downloads": 54322,
+      "sizeMB": 3.9,
+      "tags": [
+        "gold",
+        "abstract",
+        "premium"
+      ]
+    },
+    {
+      "id": "galaxy_006",
+      "title": "Dark Universe",
+      "category": "AMOLED",
+      "thumbnail": "https://cdn.example.com/thumbs/dark_universe.webp",
+      "preview": "https://cdn.example.com/previews/dark_universe.webp",
+      "image": "https://cdn.example.com/images/dark_universe.webp",
+      "resolution": "1440x3200",
+      "author": "Galaxy Studio",
+      "premium": false,
+      "featured": true,
+      "rating": 4.8,
+      "downloads": 142000,
+      "sizeMB": 3.1,
+      "tags": [
+        "black",
+        "amoled",
+        "space"
+      ]
+    },
+    {
+      "id": "galaxy_007",
+      "title": "Red Planet",
+      "category": "Planets",
+      "thumbnail": "https://cdn.example.com/thumbs/red_planet.webp",
+      "preview": "https://cdn.example.com/previews/red_planet.webp",
+      "image": "https://cdn.example.com/images/red_planet.webp",
+      "resolution": "1440x3200",
+      "author": "Galaxy Studio",
+      "premium": false,
+      "featured": false,
+      "rating": 4.6,
+      "downloads": 68111,
+      "sizeMB": 3.0,
+      "tags": [
+        "mars",
+        "planet",
+        "space"
+      ]
+    },
+    {
+      "id": "galaxy_008",
+      "title": "Earth From Space",
+      "category": "Planets",
+      "thumbnail": "https://cdn.example.com/thumbs/earth_space.webp",
+      "preview": "https://cdn.example.com/previews/earth_space.webp",
+      "image": "https://cdn.example.com/images/earth_space.webp",
+      "resolution": "1440x3200",
+      "author": "Galaxy Studio",
+      "premium": false,
+      "featured": true,
+      "rating": 5.0,
+      "downloads": 254890,
+      "sizeMB": 4.4,
+      "tags": [
+        "earth",
+        "planet",
+        "blue"
+      ]
+    },
+    {
+      "id": "galaxy_009",
+      "title": "Moonlight Sky",
+      "category": "Night",
+      "thumbnail": "https://cdn.example.com/thumbs/moonlight.webp",
+      "preview": "https://cdn.example.com/previews/moonlight.webp",
+      "image": "https://cdn.example.com/images/moonlight.webp",
+      "resolution": "1440x3200",
+      "author": "Galaxy Studio",
+      "premium": false,
+      "featured": false,
+      "rating": 4.5,
+      "downloads": 57322,
+      "sizeMB": 2.5,
+      "tags": [
+        "moon",
+        "night",
+        "stars"
+      ]
+    },
+    {
+      "id": "galaxy_010",
+      "title": "Shooting Stars",
+      "category": "Space",
+      "thumbnail": "https://cdn.example.com/thumbs/shooting_stars.webp",
+      "preview": "https://cdn.example.com/previews/shooting_stars.webp",
+      "image": "https://cdn.example.com/images/shooting_stars.webp",
+      "resolution": "1440x3200",
+      "author": "Galaxy Studio",
+      "premium": true,
+      "featured": true,
+      "rating": 5.0,
+      "downloads": 315421,
+      "sizeMB": 4.8,
+      "tags": [
+        "shooting",
+        "stars",
+        "night",
+        "premium"
+      ]
+    }
+  ]
+}
